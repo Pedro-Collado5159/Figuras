@@ -15,6 +15,9 @@ public class Principal {
 
          Figura c5=new Rectangulo(new Punto2D(9,8),8,9);
         System.out.println(c5+"\nArea: " +c5.area() +"\tPerímetro: " +c5.perímetro() );
+
+         Figura c6=new Trapecio(new Punto2D(0,8),9,8,5);
+        System.out.println(c6+"\nArea: " +c6.area() +"\tPerímetro: " +c6.perímetro() );
     }
 
 
